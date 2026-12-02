@@ -5,3 +5,4 @@
 .mobile-session{display:none}@media(max-width:700px){.mobile-session{display:flex;position:sticky;top:5px;z-index:2;justify-content:end;pointer-events:none}.mobile-session button{pointer-events:auto;background:#c8ef89}}
 
 .psycard{margin:12px 0;background:#f8faf6}.psycard h3{margin:0}.psycard dl{display:flex;flex-wrap:wrap;gap:24px}.psycard dt{font-size:14px;color:#52685c}.psycard dd{margin:0;font-weight:700}.note{white-space:pre-wrap;overflow-wrap:anywhere}.psy-fields{background:#f3f6ef;padding:14px;border-radius:9px}.psy-fields h3{margin:0}.psycard .headline{margin:0}
+@media (max-width:700px){nav button,button,select{min-height:44px}input,select,textarea{font-size:16px}header select{font-size:16px}.picker label{min-width:0;max-width:100%}.fields>*{min-width:0}nav{scrollbar-width:thin}}
